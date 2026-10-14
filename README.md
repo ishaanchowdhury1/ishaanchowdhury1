@@ -8,6 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ishaanchowdhury-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ishaanchowdhury)
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ishaanchowdhury2007@gmail.com)
+[![Hacktoberfest 2026](https://img.shields.io/badge/Hacktoberfest_2026-Completionist++-FFB000?style=flat)](https://github.com/ishaanchowdhury1)
 
 </div>
 
@@ -21,10 +22,18 @@ I'm a Computer Science undergraduate (B.Tech, Techno Main Salt Lake, Kolkata) wh
 - **Agent orchestration:** supervisor-style LangGraph workflows with conditional branching, fault-tolerant routing, and structured JSON validation.
 - **Retrieval that holds up:** hybrid dense + BM25 search, structure-aware chunking, and reranking, measured rather than assumed.
 - **Guardrails and evaluation:** hallucination detection, response validation, PII masking, and decision tracing.
+- **Local-first AI:** open-weight models (Gemma 3, Llama) running on-device through Ollama, with deterministic code handling anything that must be exact.
 - **Fundamentals:** 400+ DSA problems solved, with a focus on time and space complexity.
 
 **Philosophy**
 > Make it grounded, make it measurable, make it auditable. An agent that can't show its sources or its reasoning isn't ready to ship.
+
+---
+
+## Achievements
+
+- 🏆 **Hacktoberfest 2026 Completionist++.** Finished every milestone (Oct 12, 2026). Powered by MLH × DEV, presented by DigitalOcean.
+- 🧪 **DEV Hacktoberfest Open-Source AI Challenge.** Shipped a local-Gemma project for each weekly challenge: [TrailTalk](https://github.com/ishaanchowdhury1/trailtalk) (Week 1: Touch Grass) and [BriefBill](https://github.com/ishaanchowdhury1/briefbill) (Week 2: Side Hustle).
 
 ---
 
@@ -39,7 +48,7 @@ I'm a Computer Science undergraduate (B.Tech, Techno Main Salt Lake, Kolkata) wh
 | **Evaluation & Guardrails** | LLM Evaluation · Hallucination Detection · Response Validation · PII Masking |
 | **Cloud & MLOps** | Azure · AWS · Databricks · Unity Catalog · MLflow · Docker · Git · CI/CD · Streamlit |
 | **ML / NLP** | scikit-learn · Logistic Regression · Cross-Validation |
-| **Models & APIs** | GPT-4o-mini · GPT-4.1-mini · Llama 3.3 70B · Ollama · OpenAI API · Groq API · Hugging Face |
+| **Models & APIs** | GPT-4o-mini · GPT-4.1-mini · Llama 3.3 70B · Gemma 3 · Ollama · OpenAI API · Groq API · Hugging Face |
 
 ---
 
@@ -61,9 +70,17 @@ Multi-agent pipeline that processes invoices, matches purchase orders, detects d
 Production RAG system with governed MLflow deployments, hallucination detection, and fallback guardrails.
 `Python` `Databricks` `MLflow` `BGE Embeddings`
 
+### [BriefBill](https://github.com/ishaanchowdhury1/briefbill)
+Turns vague client briefs into clear freelance proposals. Gemma 3 (4B) runs locally via Ollama to draft the scope and flag items to confirm, while Python handles all pricing math so totals are always exact. Tested on real-world briefs, with the results published openly.
+`Python` `Streamlit` `Ollama` `Gemma 3`
+
 ### [OpenKhata](https://github.com/ishaanchowdhury1/OpenKhata)
 A local-first credit ledger (khata) for small shops. Typed or voice entries are parsed by a local LLM into a SQLite ledger, with unit-tested safety rules on the extractor.
 `Python` `Streamlit` `SQLite` `Ollama` `Whisper`
+
+### [TrailTalk](https://github.com/ishaanchowdhury1/trailtalk)
+A privacy-first, offline nature identifier and walk journal powered by local Gemma 3 through Ollama.
+`Python` `Ollama` `Gemma 3`
 
 ### [AI-Powered IT Helpdesk Triage Agent](https://github.com/ishaanchowdhury1?tab=repositories)
 Autonomous L1 ticket triage with a hybrid RAG pipeline (**95% hit@3, 0.90 MRR**), a cross-validated escalation router (**83% accuracy vs. 65% baseline**), and deterministic guardrails that caught **30/36 adversarial cases** with zero false blocks.
@@ -75,9 +92,10 @@ Autonomous L1 ticket triage with a hybrid RAG pipeline (**95% hit@3, 0.90 MRR**)
 
 ## Experience
 
-- **AI Engineering Intern, Therapy At Home** (starting now): hands-on AI engineering work alongside my studies.
+- **AI Engineering Intern, Therapy At Home** (Oct 2026 – present): hands-on AI engineering work alongside my studies.
 - **AI Agent Development Intern, SOiTA** (from 1 Nov 2026, remote): building AI agents.
 - **Technical Team (Web, ML & CP), GDG On-Campus Techno Main Salt Lake**
+- **Open Source Contributor, Hacktoberfest 2026** (Completionist++)
 
 ---
 
@@ -96,7 +114,7 @@ Autonomous L1 ticket triage with a hybrid RAG pipeline (**95% hit@3, 0.90 MRR**)
 
 ## Currently Building & Learning
 
-- **Building:** agentic AI systems across two AI internships, plus local-first AI tools like OpenKhata and TrailTalk for Hacktoberfest 2026.
+- **Building:** agentic AI systems across two AI internships, plus local-first AI tools like OpenKhata, TrailTalk and BriefBill (Hacktoberfest 2026).
 - **Sharpening:** evaluation for agents, with tighter metrics, tracing, and regression tests for multi-agent workflows.
 - **Exploring:** self-improving agent designs and hackathon builds that push orchestration and reliability.
 
