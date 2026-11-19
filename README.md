@@ -1,16 +1,27 @@
+
 <div align="center">
 
 # Hi, I'm Ishaan Chowdhury 👋
 
+### AI Agent Engineer | LangGraph & Multi-Agent Systems | RAG | MCP | LLM Guardrails
+
 <a href="https://github.com/ishaanchowdhury1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=AI+Agent+Engineer;LangGraph+%26+Multi-Agent+Systems;RAG+Pipelines+that+don't+hallucinate;LLM+apps+shipped+live%2C+end+to+end" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Building+Production+AI+Agents;Multi-Agent+Systems+with+LangGraph;RAG+Pipelines+%26+LLM+Guardrails;MCP+%7C+Tool+Calling+%7C+Agentic+AI;From+LLM+Prototypes+to+Live+Applications" alt="Typing SVG" />
 </a>
 
-**I build agentic LLM systems end to end, from multi-agent orchestration to grounded retrieval, and ship them as live applications.**
+**I build, test and deploy production AI agents end-to-end — from multi-agent orchestration and grounded RAG to business-tool integrations and reliable LLM applications.**
 
-<a href="https://linkedin.com/in/ishaanchowdhury"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:ishaanchowdhury.ic100@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=ishaanchowdhury1&style=for-the-badge&color=8B5CF6&label=Profile+Views" alt="Profile views" />
+<a href="https://linkedin.com/in/ishaanchowdhury">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:ishaanchowdhury.ic100@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/ishaanchowdhury1">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=ishaanchowdhury1&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -18,25 +29,41 @@
 
 ## 🧠 About Me
 
-- 🤖 **AI Agent Development Intern at [SOiTA](https://github.com/Soita-dev)**, building production AI agents and chatbots for real business workflows: customer support, invoicing, scheduling and inventory.
-- 🕸️ I design **LangGraph multi-agent pipelines** with stateful, fault-tolerant orchestration, function calling and structured JSON outputs.
-- 📚 I build **RAG systems** with Markdown-aware chunking, BGE and MiniLM embeddings, and similarity-threshold guardrails that say *"I don't know"* instead of making things up.
-- 🚀 **4 live AI apps** deployed on Streamlit Cloud with public demos.
-- 🧩 **400+ DSA problems** solved, with a focus on time and space complexity.
-- 🎓 B.Tech in Computer Science & Engineering, **Techno Main Salt Lake**, Kolkata (2025 – 2029)
+- 🤖 **AI Agent Engineer** with internship experience at **SOiTA** and **CloudStream**, building AI-powered applications and working on real-world client projects.
+- 🕸️ Experienced in **LangGraph and LangChain**, including supervisor-based orchestration, conditional routing, multi-agent workflows and tool calling.
+- 🔌 Building agent integrations using **MCP (Model Context Protocol)**, REST APIs, function calling and structured JSON outputs.
+- 📚 Developing **RAG pipelines** with vector databases, embeddings, source-grounded retrieval and hallucination filtering.
+- 🛡️ Focused on LLM reliability through prompt-injection protection, PII redaction, output validation and human-in-the-loop workflows.
+- 🚀 Deployed **4 live AI applications** on Streamlit Cloud.
+- 🧩 Solved **400+ Data Structures and Algorithms problems**.
+- 🎓 B.Tech Computer Science & Engineering student at **Techno Main Salt Lake, Kolkata** (2025–2029).
 
-> **How I build:** make it grounded, make it measurable, make it auditable. An agent that can't show its sources or its reasoning isn't ready to ship.
+> **My engineering philosophy:** Build AI systems that are grounded, testable, measurable and reliable — not just systems that generate convincing answers.
 
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
 
-### AI Agent Development Intern · SOiTA (Bangalore)
-*Oct 2026 – Present · Remote*
+### 🤖 AI Agent Development Intern — SOiTA
+**Bangalore, India · Remote**
 
-- Building and deploying **LLM-powered chatbots and AI agents** for live client workflows, including customer-message triage, invoicing follow-up automation, and scheduling and inventory support, working directly with the founders.
-- Integrating the **OpenAI and Anthropic Claude APIs** into client-facing tools, connecting AI models to business systems (email, calendar, POS, CRM) through REST APIs, function calling and structured outputs.
-- Testing, debugging and iterating on agent behavior from **real client feedback**, and documenting workflows so solutions can be reused across clients.
+`September 2026 – November 2026`
+
+- Building and deploying LLM-powered AI agents and chatbots for real client workflows, including customer-message triage, invoicing follow-ups, scheduling and inventory support.
+- Integrating **Anthropic Claude and OpenAI APIs** into Python applications.
+- Connecting AI agents to business systems such as email, calendars, POS and CRM through REST APIs, function calling and structured outputs.
+- Testing and debugging agent behavior against real client queries and documenting reusable workflows.
+
+### 🧠 AI Agent Development Intern — CloudStream
+**Hyderabad, India · Remote**
+
+`July 2026 – September 2026`
+
+- Built NLP data preprocessing and augmentation pipelines involving cleaning, labeling, filtering and formatting.
+- Performed dataset quality checks, including split validation, bias and drift detection, and duplicate or corrupted data removal.
+- Automated training scripts and fine-tuned open-source Hugging Face Transformers on domain-specific healthcare data.
+- Benchmarked models using accuracy, precision, recall and latency with **MLflow and TensorBoard**.
+- Prototyped FastAPI inference endpoints using Docker and documented API specifications and model architecture.
 
 ---
 
@@ -46,46 +73,70 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🕸️ [Multi-Agent Database Insights](https://github.com/ishaanchowdhury1/Multi-Agent-AI-System-for-Automated-Database-Insights)
-Supervisor-orchestrated **Analyst → Expert → Reviewer** agents that run schema analysis, NL-to-SQL, analytics summarization and **PDF reporting** in one workflow.
+### 🕸️ Multi-Agent Database Insights System
 
-- Stateful LangGraph graph with conditional branching and fault-tolerant routing between agents
-- Structured JSON outputs validated across multi-turn reasoning
+[**GitHub Repository →**](https://github.com/ishaanchowdhury1/Multi-Agent-AI-System-for-Automated-Database-Insights)
 
-`Python` `LangGraph` `GPT-4o-mini` `Streamlit` · 🟢 **Live demo**
+A supervisor-orchestrated multi-agent system for automated database analysis and reporting.
+
+- Analyst → Expert → Reviewer agent architecture.
+- Natural-language-to-SQL generation and schema analysis.
+- Stateful LangGraph orchestration with conditional branching.
+- Analytics summaries and automated PDF reporting.
+- Structured JSON output validation across multi-turn workflows.
+
+`Python` `LangGraph` `GPT-4o-mini` `Streamlit`
 
 </td>
 <td width="50%" valign="top">
 
-### 💬 [NL-to-SQL Querying Agent](https://github.com/ishaanchowdhury1/SQL-Querying-Agents-With-Tools)
-Ask a database questions in plain English. The agent introspects the schema, reasons in steps, writes the SQL and **streams** the answer live.
+### 💬 NL-to-SQL Querying Agent
 
-- ⚡ **~40% faster** responses through prompt optimization and pipeline caching
-- Dynamic tool execution in LangGraph
+[**GitHub Repository →**](https://github.com/ishaanchowdhury1/SQL-Querying-Agents-With-Tools)
 
-`Python` `LangGraph` `SQLite` `Streamlit` · 🟢 **Live demo**
+An AI-powered database assistant that converts natural-language questions into SQL queries.
+
+- Automatic database schema introspection.
+- Multi-step reasoning and dynamic tool execution.
+- Streaming responses through a Streamlit interface.
+- Approximately **40% faster query responses** through prompt optimization and execution-pipeline caching.
+
+`Python` `LangGraph` `SQL` `SQLite` `Streamlit`
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🧾 [Multi-Agent Invoice Reconciliation](https://github.com/ishaanchowdhury1/invoice-agent-system)
-A **4-agent pipeline** (Document Intelligence, PO Matching, Discrepancy Detection, Resolution) for invoice checking.
+### 🧾 Multi-Agent Invoice Reconciliation
 
-- Confidence-scored escalation with a **human-in-the-loop** approval path
-- Handles clean and scanned PDFs (pdfplumber with a Tesseract OCR fallback)
+[**GitHub Repository →**](https://github.com/ishaanchowdhury1/invoice-agent-system)
+
+A four-agent pipeline for intelligent invoice verification and discrepancy resolution.
+
+- Document Intelligence and PO Matching.
+- Discrepancy Detection and Resolution agents.
+- Confidence-scored escalation.
+- Human-in-the-loop approval workflow.
+- Processes clean and scanned PDFs using OCR fallback.
 
 `Python` `LangGraph` `pdfplumber` `Tesseract OCR`
 
 </td>
 <td width="50%" valign="top">
 
-### 🎾 [TennisRAG: Domain QA Pipeline](https://github.com/ishaanchowdhury1/TennisRAG-Retrieval-Augmented-Generation-with-LLaMA-Chroma)
-A **from-scratch RAG pipeline** for domain-specific question answering.
+### 🎾 TennisRAG — Domain-Specific RAG Pipeline
 
-- Markdown-aware chunking, all-MiniLM-L6-v2 embeddings, ChromaDB
-- 🛡️ **Hallucination guardrail:** returns *"I don't know"* when retrieved context is below a confidence threshold
+[**GitHub Repository →**](https://github.com/ishaanchowdhury1/TennisRAG-Retrieval-Augmented-Generation-with-LLaMA-Chroma)
+
+A from-scratch retrieval-augmented generation system for domain-specific question answering.
+
+- Markdown-aware document chunking.
+- all-MiniLM-L6-v2 embeddings.
+- ChromaDB vector database and semantic retrieval.
+- LLaMA 3.2 for context-grounded responses.
+- Similarity-threshold hallucination guardrail that returns "I don't know" when context confidence is insufficient.
 
 `Python` `LLaMA 3.2` `ChromaDB` `Sentence Transformers`
 
@@ -93,63 +144,95 @@ A **from-scratch RAG pipeline** for domain-specific question answering.
 </tr>
 </table>
 
-<details>
-<summary><b>📂 More projects</b></summary>
-<br>
+---
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Enterprise RAG Chatbot](https://github.com/ishaanchowdhury1/End-to-End-RAG-Chatbot-with-Databricks-LangChain-Unity-Catalog) | Enterprise document Q&A with governed MLflow deployment and fallback guardrails | LangChain · Databricks · Unity Catalog · BGE |
-| [AI Resume Analyzer](https://github.com/ishaanchowdhury1/AI-Resume-Analyzer) | Scores a resume against a job description, finds skill gaps, gives ATS tips | Groq · Llama 3.3 70B · Streamlit |
-| OpenKhata | Local-first credit ledger for small shops, from typed or voice entries | Ollama · Whisper · SQLite |
-| BriefBill | Turns vague client briefs into clear proposals, with exact pricing in Python | Gemma 3 · Ollama · Streamlit |
-| TrailTalk | Privacy-first offline nature identifier and walk journal | Gemma 3 · Ollama |
+## 🧰 Technical Skills
 
-</details>
+### 🤖 AI Agents & LLM Engineering
+
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Anthropic%20Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+</p>
+
+Multi-Agent Orchestration · Supervisor Architecture · Conditional Routing · MCP · Function Calling · Tool Use · Structured Outputs · Prompt Engineering · Streaming · LLM Evaluation & Testing
+
+### 📚 RAG, Retrieval & Guardrails
+
+<p>
+<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" />
+<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white" />
+<img src="https://img.shields.io/badge/Sentence%20Transformers-FF9D00?style=flat-square" />
+<img src="https://img.shields.io/badge/NLP-3776AB?style=flat-square" />
+</p>
+
+RAG Pipelines · BGE & MiniLM Embeddings · Vector Databases · Semantic Search · Document Chunking · Source Citations · Hugging Face Transformers · Fine-Tuning · Prompt-Injection Protection · PII Redaction · Hallucination Filtering · Human-in-the-Loop
+
+### 💻 Languages, Backend & Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,django,fastapi,mongodb,postgres,sqlite&perline=8" />
+</p>
+
+Python · SQL · JavaScript · TypeScript · FastAPI · Django · PostgreSQL · SQLite · MongoDB · REST APIs
+
+### ☁️ Tools, MLOps & Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,azure,aws,jupyter&perline=6" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorBoard-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+</p>
+
+Git · GitHub · Docker · Conda · Streamlit · MLflow · TensorBoard · Azure · AWS · Databricks · Jupyter
 
 ---
 
-## 🛠️ Tech Stack
+## 🎓 Education
 
-**🤖 Agents & LLMs**
+**B.Tech — Computer Science and Engineering**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Anthropic%20Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white)
-![Llama](https://img.shields.io/badge/Llama%203.x-0467DF?style=flat-square&logo=meta&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+Techno Main Salt Lake, Kolkata
 
-Multi-Agent Orchestration · Function Calling · Tool Use · Structured JSON Outputs · Streaming · Prompt Engineering · LLM Evaluation & Testing
+`2025 – 2029 (Expected)`
 
-**📚 RAG & Retrieval**
-
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logoColor=white)
-![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-FF9D00?style=flat-square&logo=huggingface&logoColor=white)
-
-Markdown-aware Chunking · BGE-large & MiniLM Embeddings · Vector Search · Similarity Threshold Filtering
-
-**💻 Languages, Backend & Cloud**
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,django,mongodb,sqlite,azure,aws,docker,git,github&perline=11" alt="Skills" />
-
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat-square)
-![CosmosDB](https://img.shields.io/badge/CosmosDB-0078D4?style=flat-square)
+| Academic Record | Score |
+|---|---:|
+| Current CGPA | 7.5 / 10 |
+| CBSE Class XII (2025) | 93% |
+| ICSE Class X (2023) | 95% |
 
 ---
 
-## 📊 GitHub Stats
+## 🏆 Achievements
+
+- 🚀 Deployed **4 live AI applications** on Streamlit Cloud with public demos.
+- 💻 Maintain **6 public AI/ML repositories** with READMEs, architecture diagrams and reproducible code.
+- 🧩 Solved **400+ DSA problems**, focusing on time and space complexity.
+- 🧠 Built and tested multi-agent AI workflows involving database analytics, document intelligence and business automation.
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ishaanchowdhury1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishaanchowdhury1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=ishaanchowdhury1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ishaanchowdhury1&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishaanchowdhury1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=ishaanchowdhury1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
 </div>
 
 ---
@@ -158,9 +241,22 @@ Markdown-aware Chunking · BGE-large & MiniLM Embeddings · Vector Search · Sim
 
 <div align="center">
 
-Open to **AI Agent / LLM Engineering** roles and to conversations about agentic AI, RAG and evaluation.
+**Interested in AI Agents, LLM Engineering, Multi-Agent Systems, RAG and building reliable AI products? Let's connect!**
 
-<a href="https://linkedin.com/in/ishaanchowdhury"><img src="https://img.shields.io/badge/LinkedIn-ishaanchowdhury-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:ishaanchowdhury.ic100@gmail.com"><img src="https://img.shields.io/badge/Email-ishaanchowdhury.ic100@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/ishaanchowdhury">
+<img src="https://img.shields.io/badge/LinkedIn-Ishaan%20Chowdhury-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:ishaanchowdhury.ic100@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/ishaanchowdhury1">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+*Building intelligent systems, one agent at a time.*
 
 </div>
