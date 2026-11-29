@@ -47,7 +47,7 @@
 ### 🤖 AI Agent Development Intern — SOiTA
 **Bangalore, India · Remote**
 
-`September 2026 – November 2026`
+`November 2026 – November 2026`
 
 - Building and deploying LLM-powered AI agents and chatbots for real client workflows, including customer-message triage, invoicing follow-ups, scheduling and inventory support.
 - Integrating **Anthropic Claude and OpenAI APIs** into Python applications.
@@ -57,7 +57,7 @@
 ### 🧠 AI Agent Development Intern — CloudStream
 **Hyderabad, India · Remote**
 
-`July 2026 – September 2026`
+`July 2026 – October 2026`
 
 - Built NLP data preprocessing and augmentation pipelines involving cleaning, labeling, filtering and formatting.
 - Performed dataset quality checks, including split validation, bias and drift detection, and duplicate or corrupted data removal.
